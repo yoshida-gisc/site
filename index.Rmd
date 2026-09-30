@@ -25,6 +25,8 @@ url: https://yoshida-gisc.github.io/site/
 
 ## Updates {-}
 
+- **September 25, 2026 [Event]** presented at [the 10th Cambridge–UTokyo Joint Symposium](https://sp.t.u-tokyo.ac.jp/UTokyo_Cam/activities/health-impacts-under-climate-change-2026/)
+- **September 24, 2026 [Conference]** presented a co-authored paper in [the 18th International Conference on Applied Energy (ICAE2026)](https://applied-energy.org/icae2026/)
 - **September 2, 2026 [Publication]** published a co-authored book chapter in [*EcoDesign Accelerating Social Transformation: Volume II*](https://link.springer.com/chapter/10.1007/978-981-95-9276-0_23)
 - **August 14, 2026 [Event]** hosted [CSIS International Seminar inviting Prof. Matthias Templ](https://www.csis.u-tokyo.ac.jp/event/csis_international_seminar_aug14_202608/)
 - **June 8, 2026 [Event]** hosted [International Workshop on Urban Analytics 2026 with Georgia Institute of Technology (June 8–20, 2026)](https://www.csis.u-tokyo.ac.jp/news/urban_analytics_workshop_202606/)
@@ -353,7 +355,7 @@ DOI: 10.1016/j.landurbplan.2016.02.008 [[LINK](http://www.sciencedirect.com/scie
 **Identification of potential sites for district heating and cooling using observed operational carbon data.** <br>
 *Energy Proceedings*, accepted. <br>
 DOI: --- [LINK]
-    - <font size="-1"><font color="gray">This paper will be presented at the 18th International Conference on Applied Energy (ICAE2026), Jeju, South Korea, September 22–26, 2026.</font></font>
+    - <font size="-1"><font color="gray">This paper was presented at the 18th International Conference on Applied Energy (ICAE2026), Jeju, South Korea, September 22–26, 2026.</font></font>
 1. Ryuta Tsurumi, Takahiro Yoshida (2026) <br>
 **Spatiotemporal analysis of major CO2 emission sources in the Japanese building sector.** <br>
 E3S Web of Conferences, 716, 10013. <br>
