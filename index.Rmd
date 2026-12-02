@@ -1,7 +1,7 @@
 --- 
 title: "TAKAHIRO YOSHIDA's WEBSITE"
 author: ""
-date: "September, 2026"
+date: "November, 2026"
 site: bookdown::bookdown_site
 output: bookdown::gitbook
 documentclass: book
@@ -25,13 +25,16 @@ url: https://yoshida-gisc.github.io/site/
 
 ## Updates {-}
 
+- **November 25, 2026 [Event]** presented at [UCL CASA – UTokyo CSIS Symposium: Exploring the Frontiers of Spatial Analysis](https://www.csis.u-tokyo.ac.jp/news/csis_casa_joint_symposium_202611/)
+- **November 11, 2026 [Event]** visited [Tamachi Smart Energy Center](https://eee.tokyo-gas.co.jp/case/smart_energy/case02/index.html)
+- **November 1, 2026 [Conference]** presented a leading paper and a co-authored paper in [the 35th annual meeting of the Geographic Information Systems Association (GISA2026)](https://pub.confit.atlas.jp/en/event/gisa2026) 
 - **September 25, 2026 [Event]** presented at [the 10th Cambridge–UTokyo Joint Symposium](https://sp.t.u-tokyo.ac.jp/UTokyo_Cam/activities/health-impacts-under-climate-change-2026/)
 - **September 24, 2026 [Conference]** presented a co-authored paper in [the 18th International Conference on Applied Energy (ICAE2026)](https://applied-energy.org/icae2026/)
 - **September 2, 2026 [Publication]** published a co-authored book chapter in [*EcoDesign Accelerating Social Transformation: Volume II*](https://link.springer.com/chapter/10.1007/978-981-95-9276-0_23)
 - **August 14, 2026 [Event]** hosted [CSIS International Seminar inviting Prof. Matthias Templ](https://www.csis.u-tokyo.ac.jp/event/csis_international_seminar_aug14_202608/)
 - **June 8, 2026 [Event]** hosted [International Workshop on Urban Analytics 2026 with Georgia Institute of Technology (June 8–20, 2026)](https://www.csis.u-tokyo.ac.jp/news/urban_analytics_workshop_202606/)
 - **June 3, 2026 [Conference]** presented a leading co-authored paper in [the 11th International Workshop on Compositional Data Analysis (CoDaWork2026)](https://www.coda-association.org/en/codawork2026/)
-- **May 31, 2026 [Event]** visited [the Bartlett Centre for Advanced Spatial Analysis, University College London](https://www.ucl.ac.uk/bartlett/casa)
+- **May 31, 2026 [Event]** visited [the Bartlett Centre for Advanced Spatial Analysis (CASA), University College London (UCL)](https://www.ucl.ac.uk/bartlett/casa)
 - **May 25, 2026 [Publication]** accepted a co-authored paper in [*The Lancet Regional Health - Western Pacific*](https://www.sciencedirect.com/science/article/pii/S2666606526001057)
 - **May 19, 2026 [Conference]** presented a co-authored paper in [the 12th International Conference on Indoor Air Quality, Ventilation and Energy Conservation in Buildings (IAQVEC2026)](https://iaqvec2026.org/)
 - **April 1, 2026 [Event]** appointed as Visiting Associate Professor at [the Institute of Statistical Mathematics](https://www.ism.ac.jp/index_e.html)
