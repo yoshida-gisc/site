@@ -704,6 +704,8 @@ Translated by: Morito Tsutsumi (supervision), Takahiro Yoshida, Kazuki Tamesue, 
 
 ## Awards {-}
 
+- **Best Paper Award**, the 8th International Symposium on Multimodal Transportation (ISMT 2026), December 2026. <br>
+(with Devesh Murugesan, Jingyuan Shen, Akito Murayama, Perry Pei-Ju Yang)
 - **Poster Session Award**, GIS Association of Japan, November 2025. <br>
 (with Ikuho Yamada)
 - **Excellent Joint Research Presentation Award**, CSIS DAYS 2024 (Center for Spatial Information Science, The University of Tokyo), November 2024. <br>
