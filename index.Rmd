@@ -1,7 +1,7 @@
 --- 
 title: "TAKAHIRO YOSHIDA's WEBSITE"
 author: ""
-date: "November, 2026"
+date: "December, 2026"
 site: bookdown::bookdown_site
 output: bookdown::gitbook
 documentclass: book
@@ -25,6 +25,8 @@ url: https://yoshida-gisc.github.io/site/
 
 ## Updates {-}
 
+- **December 18, 2026 [Conference]** presented a co-authored paper at [the 8th International Symposium on Multimodal Transportation (ISMT 2026)](https://research.nus.edu.sg/ismt2026/) and awarded [the Best Paper Award](https://www.csis.u-tokyo.ac.jp/news/ismt_best_paper_202612/)
+- **December 13, 2026 [Conference]** presented a leading paper at [the 40th Annual Meeting of the Applied Regional Science Conference (ARSC2026)](https://arsc.org/M022/forum/arsc2026)
 - **November 25, 2026 [Event]** presented at [UCL CASA – UTokyo CSIS Symposium: Exploring the Frontiers of Spatial Analysis](https://www.csis.u-tokyo.ac.jp/news/csis_casa_joint_symposium_202611/)
 - **November 11, 2026 [Event]** visited [Tamachi Smart Energy Center](https://eee.tokyo-gas.co.jp/case/smart_energy/case02/index.html)
 - **November 1, 2026 [Conference]** presented a leading paper and a co-authored paper in [the 35th annual meeting of the Geographic Information Systems Association (GISA2026)](https://pub.confit.atlas.jp/en/event/gisa2026) 
