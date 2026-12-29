@@ -531,18 +531,6 @@ DOI: 10.5194/ica-proc-2-152-2019 [[LINK](https://www.proc-int-cartogr-assoc.net/
 *Abstracts of the International Cartographic Association*, 1, 372. <br>
 DOI: 10.5194/ica-abs-1-372-2019 [[LINK](https://www.abstr-int-cartogr-assoc.net/1/372/2019/)]
     - <font size="-1"><font color="gray">This paper was presented at the 29th International Cartographic Conference (ICC2019), Tokyo, Japan, July 15–20, 2019.</font></font>
-1. Takahiro Yoshida, Michael Tobey, Soowon Chang, Yoshiki Yamagata (2019) <br>
-**Carbon emission intensities of each building typology: Towards a standardized framework.** <br>
-*Proceedings of the 16th International Conference on Computers in Urban Planning and Urban Management* (July 8–12, 2019; Wuhan, China), 799185. <br>
-    - <font size="-1"><font color="gray">This paper was presented at the 16th International Conference on Computers in Urban Planning and Urban Management (CUPUM2019), Wuhan, China, July 8–12, 2019.</font></font>
-1. Michael Tobey, Robert Binder, Takahiro Yoshida, Yoshiki Yamagata (2019) <br>
-**Urban systems design applicability case study: Applying urban systems design framework to North Sumida Ward Tokyo.** <br>
-*Proceedings of the 16th International Conference on Computers in Urban Planning and Urban Management* (July 8–12, 2019; Wuhan, China), 798881. <br>
-    - <font size="-1"><font color="gray">This paper was presented at the 16th International Conference on Computers in Urban Planning and Urban Management (CUPUM2019), Wuhan, China, July 8–12, 2019.</font></font>
-1. Michael Tobey, Robert Binder, Soowon Chang, Takahiro Yoshida, Yoshiki Yamagata, Perry Yang (2019) <br>
-**Urban systems design conceptual framework: Modeling, design, and emergent iterative smart communities.** <br>
-*Proceedings of the 16th International Conference on Computers in Urban Planning and Urban Management* (July 8–12, 2019; Wuhan, China), 798833. <br>
-    - <font size="-1"><font color="gray">This paper was presented at the 16th International Conference on Computers in Urban Planning and Urban Management (CUPUM2019), Wuhan, China, July 8–12, 2019.</font></font>
 1. Takahiro Yoshida, Yoshiki Yamagata, Anna Ebata, Daisuke Murakami, Kanae Matsui (2019) <br>
 **Estimating quasi-real-time building energy demand using occupancy information: A case study in Sumida, Tokyo.** <br>
 *Proceedings of the CIB World Building Congress 2019* (June 17–21, 2019; Hong Kong, China), 130–136. <br>
@@ -578,10 +566,6 @@ DOI: 10.1016/j.egypro.2019.01.823 [[LINK](https://www.sciencedirect.com/science/
 *Energy Procedia,* 158, 4292–4297. <br>
 DOI: 10.1016/j.egypro.2019.01.795 [[LINK](https://www.sciencedirect.com/science/article/pii/S1876610219308331)] <br>
     - <font size="-1"><font color="gray">This paper was presented at the 10th International Conference on Applied Energy (ICAE2018), Hong Kong, China, August 22–25, 2018.</font></font>
-1. Takahiro Yoshida, Yoshiki Yamagata, Daisuke Murakami (2018) <br>
-**Dynamic carbon mapping with micro-urban simulations towards urban system design of near zero.** <br>
-*Proceedings of the 2018 Council of Engineering Systems Universities* (June 20–22, 2018; Tokyo, Japan), SU2-1. <br>
-    - <font size="-1"><font color="gray">This paper was presented at the Council of Engineering Systems Universities 2018 Global Conference (CESUN2018), Tokyo, Japan, June 20–22, 2018.</font></font>
 1. Ayyoob Sharifi, Yihan Wu, Dararat Khamchiangta, Takahiro Yoshida, Yoshiki Yamagata (2018) <br>
 **Urban carbon mapping: Towards a standardized framework.** <br>
 *Energy Procedia,* 152, 799–808. <br>
